@@ -1,4 +1,4 @@
-# DataDate — ML-Powered Dating App for DS/ML Professionals
+# Matchup — ML-Powered Dating App for DS/ML Professionals
 
 > A full-stack dating app that uses cosine similarity, TF-IDF weighting, and a multi-dimensional compatibility engine to match Data Science and ML professionals.
 
